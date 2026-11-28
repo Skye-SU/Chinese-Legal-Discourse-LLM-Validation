@@ -1,4 +1,5 @@
 # Chinese Legal Discourse Pipeline: Collection, Frame Coding & Human–AI Validation
+### 刑事司法舆论的框架编码与 LLM 信度验证：吉首少年正当防卫案（最高法225号指导案例）
 
 > **Methodological Pilot Workflow (Python & Gemini API)**  
 > Empirical testbed: Media reports & public portal comments on China's Supreme People's Court Guiding Case No. 225 (school-bullying self-defense, 2019–2026)
