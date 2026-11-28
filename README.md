@@ -10,11 +10,11 @@
 
 In 2019, a 14-year-old middle-school student in Jishou, Hunan injured three classmates with a pocketknife while cornered and beaten by 15 peers in a school restroom. He spent **336 days in detention** before a court acquitted him on grounds of justifiable self-defense. Ten days later, however, the local procuratorate appealed the acquittal—arguing the boy was *"not isolated and helpless"* and could have sought a teacher's help during the beating. Although the higher procuratorate later withdrew the appeal and the case became **Supreme People's Court Guiding Case No. 225**, local prosecutors did not visit his home village to post a reputation-restoration notice until **November 2026**—seven years later, after the teenager had already dropped out of school.
 
-For empirical legal researchers studying media and public opinion in China, a case like this raises two practical questions:
+When that belated notice put the case back in the national spotlight, it opened a clear window onto two questions:
 
 ### Research Questions
 
-1. **Media vs. Public Framing:** How do mainstream news reports and ordinary netizens talk about the same self-defense case differently—and which frames attract the strongest public support?
+1. **Media vs. Public Framing:** How do mainstream Chinese news reports and ordinary netizens talk about the same self-defense case differently—and which frames attract the strongest public support?
 2. **Can an LLM Read Chinese Legal Irony?** Online comments on Chinese legal cases rarely state opinions plainly; netizens rely on sarcasm (`「等被打死了，再去求救吧」`), rhetorical questions (`「检查长应该受什么处分？」`), and homophone slang (`「飞法鸡鸭」` for unlawful detention). Can a large language model classify such text reliably enough for research use?
 
 ---
@@ -23,7 +23,7 @@ For empirical legal researchers studying media and public opinion in China, a ca
 
 ### 1. Gathering & Cleaning Two Voices (`Cells [1]–[2]`)
 
-To compare media reporting with public reactions, a Python workflow collected **173** news paragraphs (`BeautifulSoup` HTML parsing) and **124** portal comments (`read-only REST API`), dropping user IDs at download for privacy compliance.
+To compare media reporting with public reactions, a Python workflow collected **173** article paragraphs from **NetEase News (网易新闻, `163.com`)**—led by investigative reporting from **Red Star News (红星新闻)** alongside case commentary—using `BeautifulSoup` HTML parsing, together with **124** reader comments from the **NetEase News comment REST API** (dropping user IDs at download for privacy compliance).
 
 Raw web text is noisy—containing media footers, `<br>` tags, emoji placeholders (`[挨揍]`), and reposted lines. Cleaning and deduplication retained **207** eligible units. From these, the script drew a fixed **`N = 100` sample** (`30` news paragraphs + `70` comments **stratified across four upvote tiers**), ensuring the evaluation covers both high-upvote comments and quiet remarks rather than only top hits.
 
@@ -33,7 +33,14 @@ Raw web text is noisy—containing media footers, `<br>` tags, emoji placeholder
 
 ### 2. Teaching an LLM to Read Chinese Sarcasm—and Checking Its Work (`Cells [3]–[5]`)
 
-Before running any model, all 100 units were coded by hand into **six frames** (stored as an editable Python dictionary so a Principal Investigator can revise definitions anytime): *factual/procedural narration*, *mechanical-justice critique*, *delayed-justice harm*, *self-defense support*, *victim skepticism*, and *off-topic noise*.
+Before running any model, all 100 units were coded by hand into **six frames** (stored as an editable Python dictionary so a Principal Investigator can revise definitions anytime):
+
+- **`Factual_and_Procedural`** — Objective narration of case events, detention length, court rulings, state compensation, or SPC precedent value.
+- **`Mechanical_Justice_Critique`** — Direct or sarcastic criticism of rigid policing, the *"seek teacher help"* counter-appeal, or calls for official accountability.
+- **`Delayed_Justice_and_Harm`** — Reflection or irony on the 336-day detention, the multi-year delay in restoring reputation, school dropout, or low compensation.
+- **`Bullying_and_Defense_Stance`** — Support for the student's self-defense courage and calls to punish the 15 aggressors.
+- **`Victim_Skepticism_and_Blaming`** — Doubts questioning why the student carried a pocketknife beforehand or whether he was truly innocent.
+- **`Off_Topic_or_Noise`** — Platform deletion notices, generic praise templates, or comments about unrelated cases.
 
 Next, **`gemini-3.1-pro-preview`** (`temperature = 0.0`, constrained by a `Pydantic` JSON schema and cached locally for reproducibility) coded the same 100 units **twice** without seeing the manual labels:
 
