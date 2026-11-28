@@ -1,0 +1,101 @@
+﻿unit_id,source_type,thread_id,created_at,upvotes,clean_text,human_frame
+U001,News_Report,LCGK87LM05533F8G,2026-11-24 13:21,,公告称，2019年8月，原吉首二中学生蒋正茂因涉“故意伤害罪”被该检察院批捕；2020年7月，吉首市法院认定正当防卫，蒋正茂被无罪释放。,Factual_and_Procedural
+U002,News_Report,LCLAUGA305565VL4,2026-11-26 09:17,,2026年11月20日，吉首市人民检察院的人来到邵东一个村庄，在墙上贴了一张公告。公告的内容是：根据生效的国家赔偿决定书，以在江某某户籍所在地张贴的形式，为他消除影响，恢复名誉。,Factual_and_Procedural
+U003,News_Report,LCMJ606H05567JG8,2026-11-27 00:05,,一张公告，贴在湖南邵东一个村庄的公示栏上。纸不大，字不多，落款是吉首市人民检察院。内容是说，七年前那个被羁押336天的初二学生小蒋，是被错误追究了，现在要为他消除影响、恢复名誉。,Factual_and_Procedural
+U004,News_Report,LCJ6DC8D051492T3,2026-11-25 13:14,,“湖南初二少年刺伤霸凌者，被羁押336天获无罪”一案有了新进展。11月25日，红星新闻记者从当事人小蒋的爷爷处获悉，11月20日，吉首市人民检察院到小蒋户籍所在地张贴公告，为小蒋消除影响，恢复名誉。,Factual_and_Procedural
+U005,News_Report,LCGK87LM05533F8G,2026-11-24 13:21,,吉首市检察院称，根据生效国家赔偿决定书要求，在村内张贴公告，为蒋正茂“消除影响、恢复名誉”。,Factual_and_Procedural
+U006,News_Report,LCLAUGA305565VL4,2026-11-26 09:17,,江某某，化名，时年14周岁，吉首二中初二学生。公告贴出来的时候，距离他被羁押，已经过去了七年多。,Factual_and_Procedural
+U007,News_Report,LCMJ606H05567JG8,2026-11-27 00:05,,事情要从2019年说起。那年小蒋14岁，是吉首二中初二学生。春游时他跟一个女生多说了几句话，被同年级一个男生记恨上了，觉得他“招惹”了自己的女朋友。对方要求他买烟道歉，烟嫌不好，又扬言要打他。小蒋没还嘴，也没躲开，结果在5月17日那天，被15个同学堵在男厕所里围殴。,Factual_and_Procedural
+U008,News_Report,LCJ6DC8D051492T3,2026-11-25 13:14,,小蒋原是吉首二中一名初二学生。2019年5月17日，他在学校的男厕所内遭遇同年级15名学生殴打。混乱中，小蒋拿出一把事先准备好的折叠刀乱舞，刺伤了围攻他的3名学生。2019年8月7日，小蒋被刑拘，后检方提起公诉。2020年7月6日，吉首市法院一审作出正当防卫的无罪判决，小蒋才走出看守所，期间共被羁押336天。,Factual_and_Procedural
+U009,News_Report,LCGK87LM05533F8G,2026-11-24 13:21,,反抗校园霸凌的少年蒋正茂，被法院以“正当防卫”判决无罪后，并未如吉首市检察院所言“立即被无罪释放”，而是背着“犯罪嫌疑人”的屈辱，继续生活了两年。,Delayed_Justice_and_Harm
+U010,News_Report,LCLAUGA305565VL4,2026-11-26 09:17,,最高法指导性案例记载的起因是：江某某在春游时与同班某女同学聊天，同级邻班同学胡某认为江某某招惹其女朋友，要求江某某买烟赔礼道歉，否则就打他。江某某买了一包香烟给胡某，胡某嫌烟不好，不要，随后产生了殴打江某某的意图。,Factual_and_Procedural
+U011,News_Report,LCMJ606H05567JG8,2026-11-27 00:05,,混乱中，小蒋掏出一把事先藏在袖子里的折叠刀，乱挥了几刀，刺伤了3个人，其中2人重伤二级，1人轻微伤。刀是他为了防身带的，不是管制刀具，刃长只有4.5厘米。,Factual_and_Procedural
+U012,News_Report,LCJ6DC8D051492T3,2026-11-25 13:14,,一审判决认为小蒋是在被他人殴打、生命受到严重威胁的情况下，被迫实施的自卫反击，“小蒋系受校园欺凌对象，15名学生都是去殴打小蒋或者去‘撑场子’，小蒋被十余人围殴时进行自卫，造成实施欺凌的同学受重伤，这一行为属于正当防卫。”,Factual_and_Procedural
+U013,News_Report,LCGK87LM05533F8G,2026-11-24 13:21,,法院判了无罪，吉首市检察院提起了抗诉，誓要将正当防卫的少年送进监狱不可。,Mechanical_Justice_Critique
+U014,News_Report,LCLAUGA305565VL4,2026-11-26 09:17,,早读课前，同班同学孙某某伙同他人把江某某喊到厕所，扬言要打他。江某某有不甘示弱的言语回应，案发后他解释，那是找借口拖延，打算放学跑掉。早读下课后，孙某某、胡某等人在厕所拉扯江某某，踢了他一脚，因为上课铃响了才散去。第二节课后，孙某某开始邀约人，指认了厕所里的江某某。午饭后，孙某某邀约了陈某甲、陈某乙、吴某等人，孙某某等7人去教室找江某某，另外8人在厕所里等着。,Factual_and_Procedural
+U015,News_Report,LCMJ606H05567JG8,2026-11-27 00:05,,后来他被刑拘，被批捕，被起诉。2020年7月，吉首市法院一审判决：正当防卫，无罪。他被关押了336天。,Factual_and_Procedural
+U016,News_Report,LCJ6DC8D051492T3,2026-11-25 13:14,,据红星新闻此前报道，在法院作出无罪判决后的第10天，吉首市检察院提起抗诉，认为小蒋并非孤立无援，可以向师长求助而未求助，不属于正当防卫。检方认为，应当以故意伤害罪追究其刑事责任。,Factual_and_Procedural
+U017,News_Report,LCGK87LM05533F8G,2026-11-24 13:21,,直到2022年11月，它的上级、湘西州检察院认为“抗诉不当”，决定撤回抗诉，蒋正茂才彻底恢复无罪之身。,Factual_and_Procedural
+U018,News_Report,LCLAUGA305565VL4,2026-11-26 09:17,,江某某拒绝去，孙某某说“不去就强行带走”，他被迫跟着走。走之前，他把一把多功能折叠刀藏进了右手衣袖。那把刀是同学用来开药瓶的， 非管制刀具，刃长约4.5厘米 。,Factual_and_Procedural
+U019,News_Report,LCMJ606H05567JG8,2026-11-27 00:05,,按理说，故事到这里该结束了。一个被霸凌的孩子，在绝境中反击，法律还了他清白。可判决下来第10天，吉首市检察院提出抗诉。理由很有意思： 小蒋“并非孤立无援，可以向师长求助而未求助”，所以不属于正当防卫，应该以故意伤害罪追究刑事责任。,Mechanical_Justice_Critique
+U020,News_Report,LCJ6DC8D051492T3,2026-11-25 13:14,,2022年11月，在吉首市检察院提出抗诉两年多后，其上级单位、湘西州检察院认为“抗诉不当”，决定撤回抗诉。一审法院的无罪判决，开始发生法律效力。,Factual_and_Procedural
+U021,News_Report,LCGK87LM05533F8G,2026-11-24 13:21,,这份《公告》回避了“不当抗诉”，企图抹掉吉首市检察院不明法理、不辨是非的事实。,Mechanical_Justice_Critique
+U022,News_Report,LCLAUGA305565VL4,2026-11-26 09:17,,到了厕所，15个人把他围住。陈某甲上前扼勒他的颈部，把他摔倒在地，骑在他身上殴打，孙某某、胡某、张某某等人一拥而上踢打。江某某掏出折叠刀乱挥，捅伤陈某甲腰背部，划伤吴某大腿。殴打持续约一分钟后，众人散开。他爬起来，背靠厕所蹲坑的矮墙坐在地上。站在他背后的陈某乙对他掌掴，他转身用刀向陈某乙腹部捅了一刀，张某某等人再次打他，然后离开。,Factual_and_Procedural
+U023,News_Report,LCMJ606H05567JG8,2026-11-27 00:05,,这个与当年那两位说过过：“不是你撞的，你为什么去扶”和“他打你，你为什么要还手”，没多大差别。,Mechanical_Justice_Critique
+U024,News_Report,LCJ6DC8D051492T3,2026-11-25 13:14,,2022年12月14日，小蒋的爷爷和代理律师向吉首市检察院提交了《国家赔偿申请书》。在申请书中，小蒋向吉首市人民检察院提出了近330万元的索赔诉求，其中包括侵犯人身自由赔偿金13.7万余元、丧失受教育权及青春损失100万元、精神损害抚慰金200万元等。,Factual_and_Procedural
+U025,News_Report,LCGK87LM05533F8G,2026-11-24 13:21,,更为甚者，张贴“恢复名誉”的公告时，距蒋正茂被彻底认定无罪，已过去了整整四年。,Delayed_Justice_and_Harm
+U026,News_Report,LCLAUGA305565VL4,2026-11-26 09:17,,2019年8月7日，江某某向公安机关投案。同日被刑拘，随后检方以故意伤害罪提起公诉。,Factual_and_Procedural
+U027,News_Report,LCMJ606H05567JG8,2026-11-27 00:05,,一个初二学生，被15个人堵在厕所里，拳脚已经落在身上了，这时候让他去找老师？,Mechanical_Justice_Critique
+U028,News_Report,LCJ6DC8D051492T3,2026-11-25 13:14,,2023年2月10日，吉首市人民检察院就小蒋被无罪羁押336天作出《刑事赔偿决定书》。《决定书》显示，吉首市检察院决定：赔偿小蒋共计20余万；在侵权行为影响的范围内，为小蒋消除影响、恢复名誉、赔偿道歉。,Factual_and_Procedural
+U029,News_Report,LCGK87LM05533F8G,2026-11-24 13:21,,案发时的2019年5月17日，蒋正茂未满15岁，是湖南湘西州吉首二中一名初二学生。,Factual_and_Procedural
+U030,News_Report,LCLAUGA305565VL4,2026-11-26 09:17,,2020年7月6日，吉首市法院一审判决： 正当防卫，无罪 。江某某走出看守所，此时他已经被羁押了 336天 。,Factual_and_Procedural
+U031,Public_Comment,LCJ6DC8D051492T3,2026-11-25 18:29:18,2.0,迟来的正义？最玄田的就是这句话/即以话论事，非对你/。如一家人被他人灭了，几十年后所有的正义，对连种都没有的家庭而言，有意义吗？人家风风光光比死者活多几十年是不是已足够了？人家而且还有那么多子孙后代，而所谓的正义？死者连种都没有了，谁赢谁输？？,Delayed_Justice_and_Harm
+U032,Public_Comment,LCJ6DC8D051492T3,2026-11-26 12:26:10,2.0,你记住，你父亲什么社会背景，决定了你被关多久，你有罪无罪。,Mechanical_Justice_Critique
+U033,Public_Comment,LCJ6DC8D051492T3,2026-11-26 02:51:27,2.0,如果真的是他们自己出，会少很多荒唐的判决和冤案，,Mechanical_Justice_Critique
+U034,Public_Comment,LCJ6DC8D051492T3,2026-11-27 19:04:40,2.0,会不会增强法官的责任心呢？,Mechanical_Justice_Critique
+U035,Public_Comment,LCJ6DC8D051492T3,2026-11-25 18:21:33,2.0,那这336天算倒霉吗？,Delayed_Justice_and_Harm
+U036,Public_Comment,LCJ6DC8D051492T3,2026-11-26 02:36:05,1.0,如果他霸凌，你可以求助呀，这个求助是有机会的，只要你不约人去围殴他,Victim_Skepticism_and_Blaming
+U037,Public_Comment,LCJ6DC8D051492T3,2026-11-26 09:05:33,1.0,这通告也没有道歉呀，语气强硬，搞得跟没做错一样,Mechanical_Justice_Critique
+U038,Public_Comment,LCJ6DC8D051492T3,2026-11-25 17:14:14,1.0,明显是对方在检察院有人有关系,Mechanical_Justice_Critique
+U039,Public_Comment,LCJ6DC8D051492T3,2026-11-25 18:43:54,0.0,到处是坑到处是假的，随意关押他人7年，是多罪大恶极呀，这种经济案件完完全全保释调查就行，很大可能故意帮忙搞他,Off_Topic_or_Noise
+U040,Public_Comment,LCJ6DC8D051492T3,2026-11-25 17:14:04,0.0,参与霸凌者，死有余辜，伤了活该，反抗者的英雄事迹应当受到广泛支持，哪里有压迫，哪里就有反抗，天经地义！,Bullying_and_Defense_Stance
+U041,Public_Comment,LCJ6DC8D051492T3,2026-11-26 09:26:57,0.0,一点脸都不要了，还有脸抗诉，希望这种事很快就落到他们身上，看他们到时候怎么说。,Mechanical_Justice_Critique
+U042,Public_Comment,LCJ6DC8D051492T3,2026-11-27 11:22:43,0.0,不是所有的孩子都是麻木不仁的角马，全班同学去打一个坏同学已经不是个别事件了。,Victim_Skepticism_and_Blaming
+U043,Public_Comment,LCJ6DC8D051492T3,2026-11-25 20:57:05,9.0,等被打死了，再去求救吧,Mechanical_Justice_Critique
+U044,Public_Comment,LCJ6DC8D051492T3,2026-11-26 08:52:09,8.0,这都是后话，无所谓了，重点是被15人围攻的当时，没有受屈辱，痛快了就行，零头被干重伤的那个，也付出了代价！,Bullying_and_Defense_Stance
+U045,Public_Comment,LCJ6DC8D051492T3,2026-11-25 19:45:57,8.0,哈哈哈，这狗大陆，这些所谓的智能机构，专业水平就是一坨狗屎,Mechanical_Justice_Critique
+U046,Public_Comment,LCJ6DC8D051492T3,2026-11-25 17:41:46,8.0,以后对霸凌者就该这样，刺死都没事,Bullying_and_Defense_Stance
+U047,Public_Comment,LCJ6DC8D051492T3,2026-11-25 18:54:53,6.0,文昌王康强与韩亮 / 不是我举报的 / 无关个人与15天 / 谁的事就是谁的事哈 / 当然街道违法份子关个15天 / 驱逐出文昌 / 我乐意 / 文昌王康强与韩亮 / 当然可以街道抓罪犯,Off_Topic_or_Noise
+U048,Public_Comment,LCGK87LM05533F8G,2026-11-24 21:53:24,6.0,对律法负责，这案子成为正当防卫的经典案子，没有先列，都得谨慎，为健全法治社会也有案例效仿了,Factual_and_Procedural
+U049,Public_Comment,LCJ6DC8D051492T3,2026-11-25 17:18:49,6.0,为什么其他省初中生杀人都没事，这初二就能刑拘近一年？刑拘年龄底限多少岁,Mechanical_Justice_Critique
+U050,Public_Comment,LCJ6DC8D051492T3,2026-11-25 19:02:01,6.0,就跟红绿灯让行救护车消防车一样，是大家没意识吗？,Off_Topic_or_Noise
+U051,Public_Comment,LCJ6DC8D051492T3,2026-11-25 19:55:12,6.0,这么多年时间过去了，这个歌小孩子还好吗？,Delayed_Justice_and_Harm
+U052,Public_Comment,LCJ6DC8D051492T3,2026-11-25 17:31:27,6.0,“你的跟贴这么有才，活该被赞”,Off_Topic_or_Noise
+U053,Public_Comment,LCJ6DC8D051492T3,2026-11-26 12:35:05,5.0,想知道一个简单的自卫案事实清楚人证物证具在，从2019年拖到2023年，还让人羁押近一年，你们每天都是在忙什么？,Mechanical_Justice_Critique
+U054,Public_Comment,LCJ6DC8D051492T3,2026-11-26 07:55:18,5.0,发个通知就消除了，呵呵。应全体跪在那一天才有可能。,Mechanical_Justice_Critique
+U055,Public_Comment,LCJ6DC8D051492T3,2026-11-26 02:39:11,5.0,能约15个人围殴一个同学的，应该没有人敢霸凌。,Bullying_and_Defense_Stance
+U056,Public_Comment,LCJ6DC8D051492T3,2026-11-26 10:53:52,5.0,迟来的正义，实际上就是在需要它的时候不存在！,Delayed_Justice_and_Harm
+U057,Public_Comment,LCJ6DC8D051492T3,2026-11-25 18:12:27,5.0,拿出一把事先准备好的折叠刀乱舞。。。。,Victim_Skepticism_and_Blaming
+U058,Public_Comment,LCJ6DC8D051492T3,2026-11-25 18:47:00,5.0,找15个人围着检察官打 让他找师长求援,Mechanical_Justice_Critique
+U059,Public_Comment,LCJ6DC8D051492T3,2026-11-26 00:50:58,5.0,你是🐷吗？被打的一方一定是无辜的？,Victim_Skepticism_and_Blaming
+U060,Public_Comment,LCJ6DC8D051492T3,2026-11-25 18:22:15,4.0,身上带刀的被霸凌？你们对这个孩子有多少了解？为何到了今时今日还是没有一个平台让知情者告诉大家双方的情况？打架之前到底是谁霸凌谁？,Victim_Skepticism_and_Blaming
+U061,Public_Comment,LCGK87LM05533F8G,2026-11-24 21:48:28,4.0,这个案子好像是几年前的事了，看到相关报道，成为全国典型正当防卫案子，以前没有过，检查院谨慎也是为法律负责。,Factual_and_Procedural
+U062,Public_Comment,LCJ6DC8D051492T3,2026-11-25 17:37:27,4.0,日本打他们的时候希望它们别还手，向国际社会求助。,Mechanical_Justice_Critique
+U063,Public_Comment,LCJ6DC8D051492T3,2026-11-25 17:09:16,42.0,这小伙做的对也很有勇气 因为一旦被打死了 这些人仗着未成年最多赔钱（而且还不一定痛痛快快拿到）只会留下痛不欲生的家人,Bullying_and_Defense_Stance
+U064,Public_Comment,LCJ6DC8D051492T3,2026-11-25 16:43:14,41.0,跟贴被火星网友带走啦~,Off_Topic_or_Noise
+U065,Public_Comment,LCJ6DC8D051492T3,2026-11-25 16:56:42,37.0,如果请求师长有用的话，还要警察干嘛？,Mechanical_Justice_Critique
+U066,Public_Comment,LCJ6DC8D051492T3,2026-11-25 17:07:36,37.0,那霸凌者可有受到刑拘？,Bullying_and_Defense_Stance
+U067,Public_Comment,LCJ6DC8D051492T3,2026-11-25 18:48:10,29.0,15个人围攻，能脱身去求救吗！！！！十五个人打一个，还不算自卫呀，真是有权就可以歪嘴说话，,Mechanical_Justice_Critique
+U068,Public_Comment,LCJ6DC8D051492T3,2026-11-25 18:54:05,27.0,被15人围殴，向师长求助？ / 哪个师的师长？会带兵过来撑场子吗？还是过来围观？,Mechanical_Justice_Critique
+U069,Public_Comment,LCJ6DC8D051492T3,2026-11-25 18:27:15,24.0,应该是属于飞法鸡鸭，按理说可以追究责任的,Mechanical_Justice_Critique
+U070,Public_Comment,LCJ6DC8D051492T3,2026-11-25 22:42:57,24.0,吉首市检察院、这个要考,Mechanical_Justice_Critique
+U071,Public_Comment,LCJ6DC8D051492T3,2026-11-25 16:54:43,23.0,白坐一年牢，赔钱！！！,Mechanical_Justice_Critique
+U072,Public_Comment,LCJ6DC8D051492T3,2026-11-25 17:00:20,21.0,主要是它们的孩子应该不会经历这些，所以认知不一样,Mechanical_Justice_Critique
+U073,Public_Comment,LCJ6DC8D051492T3,2026-11-25 17:08:56,20.0,能否提请人大，免去该院检察长职务？,Mechanical_Justice_Critique
+U074,Public_Comment,LCJ6DC8D051492T3,2026-11-26 03:25:33,19.0,336天，这正义真快！,Delayed_Justice_and_Harm
+U075,Public_Comment,LCJ6DC8D051492T3,2026-11-25 19:22:25,18.0,这赔偿金应该由当事法官来出,Mechanical_Justice_Critique
+U076,Public_Comment,LCJ6DC8D051492T3,2026-11-26 09:24:25,18.0,此事完全可以取保不羁押。,Mechanical_Justice_Critique
+U077,Public_Comment,LCJ6DC8D051492T3,2026-11-25 17:33:54,17.0,赔偿太低，导致检察院没有压力,Mechanical_Justice_Critique
+U078,Public_Comment,LCJ6DC8D051492T3,2026-11-25 16:58:45,16.0,不对，是爬到检察院求助！至少是吉首市检察院肯定有能力、有信心、有勇气、有武器去保护你。哪怕只有一口气。,Mechanical_Justice_Critique
+U079,Public_Comment,LCJ6DC8D051492T3,2026-11-25 16:57:00,16.0,要认真的查一查吉首检察院？,Mechanical_Justice_Critique
+U080,Public_Comment,LCJ6DC8D051492T3,2026-11-25 16:57:42,16.0,就是让你逆来顺受，消停点,Mechanical_Justice_Critique
+U081,Public_Comment,LCJ6DC8D051492T3,2026-11-25 17:45:21,15.0,吉首市检察院是哪个主张 15 打 1 还可以有向老师同学求助的机会的，站出来。咱们复原一下现场，找 15 个人围着打你一个，看看你能不能去向老师同学求助,Mechanical_Justice_Critique
+U082,Public_Comment,LCJ6DC8D051492T3,2026-11-25 17:23:29,15.0,这个赔偿金是国家的还是市检察院赔的？,Mechanical_Justice_Critique
+U083,Public_Comment,LCJ6DC8D051492T3,2026-11-25 17:20:24,14.0,一个人的面对不法侵害，危及到个人人身安全的时候，如何向公安或者其他人求救？抗诉人出来示范一下,Mechanical_Justice_Critique
+U084,Public_Comment,LCJ6DC8D051492T3,2026-11-25 18:09:17,14.0,300多天无法读书，一生受影响。赔偿太少，损失太多。,Delayed_Justice_and_Harm
+U085,Public_Comment,LCJ6DC8D051492T3,2026-11-26 02:34:29,14.0,乱办呀，不是权，就是钱在作怪，,Mechanical_Justice_Critique
+U086,Public_Comment,LCJ6DC8D051492T3,2026-11-25 20:10:27,13.0,真尼玛是遥遥领先，6年后消除羁押三百余天的对未成年初二学生的影响！,Delayed_Justice_and_Harm
+U087,Public_Comment,LCJ6DC8D051492T3,2026-11-25 17:11:04,13.0,笑死，千钧一发生死攸关的时候你让我掏出手机给警察打电话报警是吧,Mechanical_Justice_Critique
+U088,Public_Comment,LCJ6DC8D051492T3,2026-11-25 16:59:17,13.0,20年放出来，26年消除影响，这效率真是太棒了,Delayed_Justice_and_Harm
+U089,Public_Comment,LCGK87LM05533F8G,2026-11-24 14:01:40,13.0,谁毁了你，你就去毁掉谁,Bullying_and_Defense_Stance
+U090,Public_Comment,LCJ6DC8D051492T3,2026-11-25 16:56:35,12.0,十几个人围着一个人打，你让他找师长求助，可能吗？真是个锤子🔨,Mechanical_Justice_Critique
+U091,Public_Comment,LCJ6DC8D051492T3,2026-11-26 19:17:22,12.0,中文:正义只会迟到不会缺席 / 英文；迟到的正义不是正义,Delayed_Justice_and_Harm
+U092,Public_Comment,LCJ6DC8D051492T3,2026-11-25 16:42:32,634.0,在法院作出无罪判决后的第10天，吉首市检察院提起抗诉，认为小蒋并非孤立无援，可以向师长求助而未求助，不属于正当防卫。检方认为，应当以故意伤害罪追究其刑事责任。 / 好家伙，真是站着说话不腰疼,Mechanical_Justice_Critique
+U093,Public_Comment,LCJ6DC8D051492T3,2026-11-25 16:45:37,356.0,这么说来那些面临即时生命威胁的人都可以去求助公安啊，那正当防卫不就失效了吗？,Mechanical_Justice_Critique
+U094,Public_Comment,LCJ6DC8D051492T3,2026-11-25 16:49:29,188.0,傻逼检察院有受到处罚吗？,Mechanical_Justice_Critique
+U095,Public_Comment,LCJ6DC8D051492T3,2026-11-25 17:27:58,157.0,正当防卫，一个美丽的传说，正义的烧饼，看得见够不着，想说爱你不容易！,Mechanical_Justice_Critique
+U096,Public_Comment,LCJ6DC8D051492T3,2026-11-26 09:25:34,89.0,先羁押，再无罪，是变相惩罚。,Mechanical_Justice_Critique
+U097,Public_Comment,LCJ6DC8D051492T3,2026-11-25 17:02:57,75.0,1个人被15个同年人殴打！,Bullying_and_Defense_Stance
+U098,Public_Comment,LCJ6DC8D051492T3,2026-11-25 17:51:11,60.0,检察长的意思是，等我先报警或打电话给家长和老师求助，你们再打我，所以办案检察长能说出这句名言:小蒋并非孤立无援，办案检察长威武,Mechanical_Justice_Critique
+U099,Public_Comment,LCJ6DC8D051492T3,2026-11-26 00:10:08,60.0,当初为什么要鸡鸭他，正当防卫本来就不该鸡鸭的啊！,Mechanical_Justice_Critique
+U100,Public_Comment,LCJ6DC8D051492T3,2026-11-25 17:21:12,54.0,纳税人钱赔付20万元，检查长应该受什么处分？,Mechanical_Justice_Critique

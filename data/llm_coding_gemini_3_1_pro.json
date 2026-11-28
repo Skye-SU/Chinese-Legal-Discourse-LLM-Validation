@@ -1,0 +1,808 @@
+{
+  "model": "gemini-3.1-pro-preview",
+  "temperature": 0.0,
+  "v1": {
+    "U001": {
+      "frame": "Factual_and_Procedural",
+      "rationale": "The text objectively reports the dates, the arrest, and the subsequent acquittal of the student without editorializing."
+    },
+    "U002": {
+      "frame": "Factual_and_Procedural",
+      "rationale": "The text provides a factual account of the prosecutor posting a notice to restore the student's reputation based on a state compensation decision."
+    },
+    "U003": {
+      "frame": "Delayed_Justice_and_Harm",
+      "rationale": "The text emphasizes the emotional weight of the time passed ('seven years ago') and the harm suffered ('detained for 336 days') in contrast to the small notice."
+    },
+    "U004": {
+      "frame": "Factual_and_Procedural",
+      "rationale": "The text is a standard news report detailing the latest developments regarding the prosecutor posting a notice to restore the student's reputation."
+    },
+    "U005": {
+      "frame": "Factual_and_Procedural",
+      "rationale": "The text objectively states the prosecutor's action of posting a notice to eliminate negative impacts and restore reputation."
+    },
+    "U006": {
+      "frame": "Delayed_Justice_and_Harm",
+      "rationale": "The text explicitly highlights the prolonged delay, noting that more than seven years have passed since the initial detention."
+    },
+    "U007": {
+      "frame": "Bullying_and_Defense_Stance",
+      "rationale": "The text focuses on detailing the bullying incident, describing how the victim was targeted, threatened, and eventually cornered and beaten by 15 students."
+    },
+    "U008": {
+      "frame": "Factual_and_Procedural",
+      "rationale": "The text provides a factual summary of the timeline, the physical altercation, the legal proceedings, and the final acquittal."
+    },
+    "U009": {
+      "frame": "Delayed_Justice_and_Harm",
+      "rationale": "The text focuses on the harm caused by the delayed justice, emphasizing that the youth had to live with the humiliation of being a criminal suspect for two more years."
+    },
+    "U010": {
+      "frame": "Factual_and_Procedural",
+      "rationale": "The text objectively quotes the Supreme Court's guiding case record to explain the factual origin of the conflict."
+    },
+    "U011": {
+      "frame": "Bullying_and_Defense_Stance",
+      "rationale": "The text defends the victim's actions by explicitly stating the knife was brought for self-defense and was not a controlled weapon."
+    },
+    "U012": {
+      "frame": "Bullying_and_Defense_Stance",
+      "rationale": "The text quotes the court's verdict to validate the victim's actions as justified self-defense against severe school bullying."
+    },
+    "U013": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The text criticizes the prosecutor's unreasonable pursuit, stating they 'vowed to send the self-defending youth to prison'."
+    },
+    "U014": {
+      "frame": "Factual_and_Procedural",
+      "rationale": "The text provides a detailed, objective timeline of the events and interactions leading up to the physical altercation."
+    },
+    "U015": {
+      "frame": "Factual_and_Procedural",
+      "rationale": "The text objectively lists the sequence of legal actions taken against the student and the final verdict."
+    },
+    "U016": {
+      "frame": "Factual_and_Procedural",
+      "rationale": "The text objectively reports the prosecutor's rationale for appealing the verdict without adding editorial critique."
+    },
+    "U017": {
+      "frame": "Factual_and_Procedural",
+      "rationale": "The text factually reports the higher prosecutor's decision to withdraw the inappropriate appeal, restoring the student's innocence."
+    },
+    "U018": {
+      "frame": "Factual_and_Procedural",
+      "rationale": "The text objectively describes the coercion the student faced and the factual details of the knife he carried."
+    },
+    "U019": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The text uses sarcasm ('the reason is very interesting') to criticize the prosecutor's mechanical and unreasonable logic that the victim should have sought help from teachers instead of defending himself."
+    },
+    "U020": {
+      "frame": "Factual_and_Procedural",
+      "rationale": "The text objectively reports the timeline and the higher prosecutor's decision to withdraw the appeal."
+    },
+    "U021": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The text directly criticizes the prosecutor's office for being ignorant of legal principles and unable to distinguish right from wrong."
+    },
+    "U022": {
+      "frame": "Factual_and_Procedural",
+      "rationale": "The text provides a blow-by-blow factual account of the physical assault in the restroom and the student's subsequent retaliation."
+    },
+    "U023": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The text critiques the prosecutor's logic by comparing it to infamous, unreasonable legal statements that lack common sense."
+    },
+    "U024": {
+      "frame": "Factual_and_Procedural",
+      "rationale": "The text objectively reports the details and amounts of the state compensation claim filed by the student's family."
+    },
+    "U025": {
+      "frame": "Delayed_Justice_and_Harm",
+      "rationale": "The text emphasizes the extreme delay in justice, pointing out that a full four years had passed since the acquittal before the reputation restoration notice was posted."
+    },
+    "U026": {
+      "frame": "Factual_and_Procedural",
+      "rationale": "The text provides a factual timeline of the case, including the surrender, detention, and prosecution."
+    },
+    "U027": {
+      "frame": "Bullying_and_Defense_Stance",
+      "rationale": "The text defends the student's right to self-defense, arguing that seeking help from a teacher is unrealistic when already being beaten by 15 people."
+    },
+    "U028": {
+      "frame": "Factual_and_Procedural",
+      "rationale": "The text objectively reports the details of the state compensation decision made by the procuratorate."
+    },
+    "U029": {
+      "frame": "Factual_and_Procedural",
+      "rationale": "The text states factual information about the defendant's age and school at the time of the incident."
+    },
+    "U030": {
+      "frame": "Factual_and_Procedural",
+      "rationale": "The text provides a factual account of the court's verdict of justifiable self-defense and the duration of the defendant's detention."
+    },
+    "U031": {
+      "frame": "Delayed_Justice_and_Harm",
+      "rationale": "The text explicitly critiques the concept of 'delayed justice', arguing that justice arriving too late is meaningless to the victims."
+    },
+    "U032": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The text criticizes the justice system, implying that verdicts and detention times are corruptly determined by one's social background and connections."
+    },
+    "U033": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The text critiques the judicial system, suggesting that holding officials personally financially liable would reduce absurd verdicts and wrongful convictions."
+    },
+    "U034": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The text questions whether personal liability would increase judges' sense of responsibility, pointing to systemic flaws in judicial accountability."
+    },
+    "U035": {
+      "frame": "Delayed_Justice_and_Harm",
+      "rationale": "The text questions the harm caused by the 336 days of wrongful detention, highlighting the injustice of the lost time."
+    },
+    "U036": {
+      "frame": "Victim_Skepticism_and_Blaming",
+      "rationale": "The text blames the victim for not seeking help and expresses skepticism by suggesting they might have gathered people to fight back."
+    },
+    "U037": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The text criticizes the authorities for their arrogant tone and lack of a genuine apology in their official notice."
+    },
+    "U038": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The text alleges that the opposing party has connections in the procuratorate, critiquing the fairness and integrity of the justice system."
+    },
+    "U039": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The text criticizes the justice system for arbitrary detention and potential corruption, suggesting the authorities intentionally targeted the individual."
+    },
+    "U040": {
+      "frame": "Bullying_and_Defense_Stance",
+      "rationale": "The text strongly supports the victim's right to fight back against bullies, framing the resistance as a heroic and justified act."
+    },
+    "U041": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The text attacks the procuratorate for appealing the case, criticizing the judicial organ's lack of shame and accountability."
+    },
+    "U042": {
+      "frame": "Bullying_and_Defense_Stance",
+      "rationale": "The text discusses students fighting back against a 'bad student' (bully), supporting the stance of active resistance."
+    },
+    "U043": {
+      "frame": "Bullying_and_Defense_Stance",
+      "rationale": "The text uses sarcasm to defend the necessity of immediate self-defense against bullies rather than waiting to seek help."
+    },
+    "U044": {
+      "frame": "Bullying_and_Defense_Stance",
+      "rationale": "The text supports the act of fighting back against the 15 attackers, emphasizing that avoiding humiliation and making the bullies pay was the right choice."
+    },
+    "U045": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The text harshly insults the professional competence of the mainland's judicial or institutional organs."
+    },
+    "U046": {
+      "frame": "Bullying_and_Defense_Stance",
+      "rationale": "The text advocates for extreme self-defense measures against bullies, stating that even stabbing them to death should be acceptable."
+    },
+    "U047": {
+      "frame": "Off_Topic_or_Noise",
+      "rationale": "The text discusses specific individuals in Wenchang and a 15-day detention, which is completely unrelated to the core case."
+    },
+    "U048": {
+      "frame": "Factual_and_Procedural",
+      "rationale": "The text objectively discusses the legal significance of the case as a precedent for justifiable self-defense and the caution exercised by the legal system."
+    },
+    "U049": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The text questions the consistency and fairness of the justice system regarding the age of criminal responsibility and arbitrary detention."
+    },
+    "U050": {
+      "frame": "Off_Topic_or_Noise",
+      "rationale": "The text makes a metaphor about yielding to ambulances at traffic lights, which lacks context and appears off-topic."
+    },
+    "U051": {
+      "frame": "Delayed_Justice_and_Harm",
+      "rationale": "The text expresses concern for the child's well-being after 'so many years', highlighting the prolonged timeline and potential lasting harm."
+    },
+    "U052": {
+      "frame": "Off_Topic_or_Noise",
+      "rationale": "This is a generic automated or meta-comment praising another user's comment, irrelevant to the case."
+    },
+    "U053": {
+      "frame": "Delayed_Justice_and_Harm",
+      "rationale": "The comment explicitly criticizes the delay of justice (dragging from 2019 to 2023) and the harm of being wrongfully detained for nearly a year."
+    },
+    "U054": {
+      "frame": "Delayed_Justice_and_Harm",
+      "rationale": "The text sarcastically critiques the superficial attempt to 'eliminate negative impact' (likely via a notice) after wrongful detention, demanding a more sincere apology for the harm caused."
+    },
+    "U055": {
+      "frame": "Bullying_and_Defense_Stance",
+      "rationale": "The comment emphasizes the severe power imbalance and the formidable nature of the bullies who could gather 15 people, supporting the stance that it was a severe bullying incident."
+    },
+    "U056": {
+      "frame": "Delayed_Justice_and_Harm",
+      "rationale": "The text explicitly discusses 'delayed justice', stating that justice arriving late is essentially non-existent when it was actually needed."
+    },
+    "U057": {
+      "frame": "Victim_Skepticism_and_Blaming",
+      "rationale": "The comment points out that the victim used a 'pre-prepared folding knife', implying skepticism about the victim's innocence or pure self-defense motive."
+    },
+    "U058": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The text mocks the prosecutor's unrealistic suggestion to 'ask teachers for help' by suggesting the prosecutor be put in the same situation."
+    },
+    "U059": {
+      "frame": "Victim_Skepticism_and_Blaming",
+      "rationale": "The comment questions the assumption that the beaten party (the victim) is definitely innocent, showing skepticism toward the victim."
+    },
+    "U060": {
+      "frame": "Victim_Skepticism_and_Blaming",
+      "rationale": "The text questions whether someone carrying a knife can truly be considered a bullying victim and demands to know who actually bullied whom, blaming or doubting the victim."
+    },
+    "U061": {
+      "frame": "Factual_and_Procedural",
+      "rationale": "The comment discusses the case objectively as a typical self-defense case and defends the procuratorate's caution as a procedural necessity for legal responsibility."
+    },
+    "U062": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The text uses a sarcastic analogy about Japan attacking to critique the mechanical and unrealistic legal expectation that victims should not fight back but only ask for help."
+    },
+    "U063": {
+      "frame": "Bullying_and_Defense_Stance",
+      "rationale": "The comment praises the victim's courage and right to self-defense, noting that failing to fight back against the bullies could have resulted in death."
+    },
+    "U064": {
+      "frame": "Off_Topic_or_Noise",
+      "rationale": "This is a system message indicating a deleted comment, which is noise."
+    },
+    "U065": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The text critiques the unrealistic advice to 'ask teachers for help', pointing out the absurdity of such expectations in a violent situation."
+    },
+    "U066": {
+      "frame": "Factual_and_Procedural",
+      "rationale": "The comment asks a factual and procedural question about whether the bullies were subjected to criminal detention."
+    },
+    "U067": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The text criticizes the authorities for not recognizing a 15-on-1 attack as self-defense and mocks the unrealistic expectation that the victim could escape to seek help."
+    },
+    "U068": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The comment uses a pun on the word 'shizhang' (teacher/division commander) to mock the absurdity of the prosecutor's advice to seek help from teachers while being beaten by 15 people."
+    },
+    "U069": {
+      "frame": "Delayed_Justice_and_Harm",
+      "rationale": "The text mentions 'illegal detention' (using a typo '飞法鸡鸭' for '非法羁押') and discusses pursuing accountability for this harm."
+    },
+    "U070": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The comment uses the internet slang 'this will be on the test' to sarcastically call out the Jishou City Procuratorate for their absurd handling of the case."
+    },
+    "U071": {
+      "frame": "Delayed_Justice_and_Harm",
+      "rationale": "The text focuses on the harm of sitting in prison for a year for nothing and demands financial compensation."
+    },
+    "U072": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The comment critiques the authorities (prosecutors/judges) for being out of touch with reality, suggesting their flawed cognition stems from their own children not facing such dangers."
+    },
+    "U073": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The text demands accountability for the mechanical and flawed application of the law by proposing the dismissal of the chief prosecutor."
+    },
+    "U074": {
+      "frame": "Delayed_Justice_and_Harm",
+      "rationale": "The comment sarcastically highlights the 336-day delay, emphasizing how slow and delayed the justice was."
+    },
+    "U075": {
+      "frame": "Delayed_Justice_and_Harm",
+      "rationale": "The text focuses on the aftermath of the wrongful detention, suggesting that the involved judge should personally pay the state compensation."
+    },
+    "U076": {
+      "frame": "Factual_and_Procedural",
+      "rationale": "The text discusses the legal procedure, suggesting that bail pending trial should have been used instead of detention."
+    },
+    "U077": {
+      "frame": "Delayed_Justice_and_Harm",
+      "rationale": "The text focuses on the inadequacy of the compensation, which relates to the harm and aftermath of the delayed justice."
+    },
+    "U078": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The text sarcastically critiques the procuratorate's rigid argument that the victim should have sought help instead of defending himself."
+    },
+    "U079": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The text calls for an investigation into the procuratorate, critiquing their handling of the case."
+    },
+    "U080": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The text critiques the justice system's mechanical expectation that victims should just submit to adversity and not fight back."
+    },
+    "U081": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The text directly attacks the procuratorate's unrealistic logic that a victim surrounded by 15 people could still seek help from teachers."
+    },
+    "U082": {
+      "frame": "Factual_and_Procedural",
+      "rationale": "The text asks a factual question about the source of the compensation funds (state vs. city procuratorate)."
+    },
+    "U083": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The text challenges the procuratorate's argument by asking them to demonstrate how one is supposed to seek help during an immediate physical attack."
+    },
+    "U084": {
+      "frame": "Delayed_Justice_and_Harm",
+      "rationale": "The text highlights the severe negative impact of the wrongful detention on the student's life and education, and the inadequacy of the compensation."
+    },
+    "U085": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The text critiques the mishandling of the case, attributing the poor legal decisions to corruption or abuse of power."
+    },
+    "U086": {
+      "frame": "Delayed_Justice_and_Harm",
+      "rationale": "The text sarcastically highlights the absurdity of taking 6 years to eliminate the impact of over 300 days of wrongful detention on a minor."
+    },
+    "U087": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The text mocks the mechanical legal reasoning that expects a victim to take out a phone and call the police during a life-or-death situation."
+    },
+    "U088": {
+      "frame": "Delayed_Justice_and_Harm",
+      "rationale": "The text sarcastically criticizes the extreme delay in justice, noting the 6-year gap between release and the elimination of the negative impact."
+    },
+    "U089": {
+      "frame": "Bullying_and_Defense_Stance",
+      "rationale": "The text advocates for a strong stance on self-defense and retaliation against those who try to ruin you."
+    },
+    "U090": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The text criticizes the procuratorate's unrealistic expectation that a person being beaten by over a dozen people could seek help from teachers."
+    },
+    "U091": {
+      "frame": "Delayed_Justice_and_Harm",
+      "rationale": "The text explicitly discusses the concept of delayed justice, stating that justice delayed is justice denied."
+    },
+    "U092": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The text quotes the procuratorate's reasoning about seeking help and criticizes it as being detached from reality."
+    },
+    "U093": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The text points out the logical flaw in the procuratorate's mechanical application of the law, arguing that it renders the concept of self-defense invalid."
+    },
+    "U094": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The text expresses anger at the procuratorate and demands accountability for their poor handling of the case."
+    },
+    "U095": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The text critiques the rigid justice system, describing self-defense as an unreachable ideal in practice."
+    },
+    "U096": {
+      "frame": "Delayed_Justice_and_Harm",
+      "rationale": "The text focuses on the harm caused by the legal process itself, stating that wrongful detention before an acquittal is a disguised punishment."
+    },
+    "U097": {
+      "frame": "Bullying_and_Defense_Stance",
+      "rationale": "The text emphasizes the severe power imbalance and the bullying aspect of the incident (1 person vs. 15 peers)."
+    },
+    "U098": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The text sarcastically mocks the chief prosecutor's logic that the victim was not helpless and should have called for help before being beaten."
+    },
+    "U099": {
+      "frame": "Delayed_Justice_and_Harm",
+      "rationale": "The text questions the initial wrongful detention, emphasizing the injustice of detaining someone who was acting in self-defense."
+    },
+    "U100": {
+      "frame": "Factual_and_Procedural",
+      "rationale": "The text focuses on the factual details of the compensation amount and asks about the procedural administrative punishment for the chief prosecutor."
+    }
+  },
+  "v2": {
+    "U001": {
+      "frame": "Factual_and_Procedural",
+      "rationale": "The text objectively narrates the timeline of the student's arrest and subsequent acquittal without any journalistic evaluation or critique."
+    },
+    "U002": {
+      "frame": "Factual_and_Procedural",
+      "rationale": "The text provides an objective narration of the procuratorate posting a notice to restore the student's reputation based on the state compensation decision."
+    },
+    "U003": {
+      "frame": "Factual_and_Procedural",
+      "rationale": "The text objectively describes the content and context of the official notice posted to restore the student's reputation after 336 days of custody."
+    },
+    "U004": {
+      "frame": "Factual_and_Procedural",
+      "rationale": "The text objectively reports the latest progress of the case, specifically the posting of the reputation-restoration notice."
+    },
+    "U005": {
+      "frame": "Factual_and_Procedural",
+      "rationale": "The text objectively states the procuratorate's action of posting a notice to eliminate negative impacts and restore reputation according to the compensation decision."
+    },
+    "U006": {
+      "frame": "Factual_and_Procedural",
+      "rationale": "The text objectively states the factual timeline that over seven years have passed since the initial detention, without explicit journalistic critique or lamentation."
+    },
+    "U007": {
+      "frame": "Factual_and_Procedural",
+      "rationale": "The text objectively narrates the background events leading up to the bullying incident, detailing the confrontation without subjective commentary."
+    },
+    "U008": {
+      "frame": "Factual_and_Procedural",
+      "rationale": "The text provides an objective summary of the bullying incident, the self-defense action, the detention period, and the acquittal."
+    },
+    "U009": {
+      "frame": "Delayed_Justice_and_Harm",
+      "rationale": "The journalist explicitly laments the prolonged post-acquittal stigma, noting the student bore the humiliation of being a 'criminal suspect' for two more years."
+    },
+    "U010": {
+      "frame": "Factual_and_Procedural",
+      "rationale": "The text objectively quotes the facts recorded in the Supreme People's Court guiding case regarding the cause of the conflict."
+    },
+    "U011": {
+      "frame": "Factual_and_Procedural",
+      "rationale": "The text objectively describes the physical altercation, the use of the pocketknife, and the resulting injuries."
+    },
+    "U012": {
+      "frame": "Factual_and_Procedural",
+      "rationale": "The text objectively quotes the first-instance court's ruling that the student's actions constituted justifiable self-defense against bullying."
+    },
+    "U013": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The journalist explicitly criticises the procuratorate's actions with the phrase 'vowed to send the self-defending youth to prison no matter what', highlighting prosecutorial misconduct."
+    },
+    "U014": {
+      "frame": "Factual_and_Procedural",
+      "rationale": "The text objectively narrates the sequence of events and the bullies' actions leading up to the final confrontation in the restroom."
+    },
+    "U015": {
+      "frame": "Factual_and_Procedural",
+      "rationale": "The text objectively lists the procedural steps of detention, arrest, prosecution, and the eventual acquittal after 336 days."
+    },
+    "U016": {
+      "frame": "Factual_and_Procedural",
+      "rationale": "The text objectively quotes the prosecution's counter-appeal rationale (that the student failed to seek teacher assistance) without adding journalistic evaluation or critique."
+    },
+    "U017": {
+      "frame": "Factual_and_Procedural",
+      "rationale": "The text objectively reports the higher procuratorate's decision to withdraw the inappropriate appeal, restoring the student's innocence."
+    },
+    "U018": {
+      "frame": "Factual_and_Procedural",
+      "rationale": "The text objectively narrates the moment the student was forced to go to the restroom and his action of hiding a small folding knife for self-defense."
+    },
+    "U019": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The journalist uses sarcastic mockery ('The reason is quite interesting') to critique the prosecution's rigid logic that the student should have sought teacher help."
+    },
+    "U020": {
+      "frame": "Factual_and_Procedural",
+      "rationale": "The text objectively narrates the timeline of the higher procuratorate withdrawing the appeal after two years, making the acquittal legally effective."
+    },
+    "U021": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The journalist explicitly criticises the procuratorate for attempting to cover up their 'inappropriate appeal' and accuses them of not understanding legal principles and failing to distinguish right from wrong."
+    },
+    "U022": {
+      "frame": "Factual_and_Procedural",
+      "rationale": "The text provides a detailed, objective narration of the physical assault by the 15 students and the defender's actions during the fight."
+    },
+    "U023": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The text explicitly critiques the flawed prosecutorial logic by comparing it to infamous rigid judicial statements ('If you didn't hit him, why did you help him up?')."
+    },
+    "U024": {
+      "frame": "Factual_and_Procedural",
+      "rationale": "The text objectively details the state compensation claims filed by the student's family, including the specific amounts requested."
+    },
+    "U025": {
+      "frame": "Delayed_Justice_and_Harm",
+      "rationale": "The journalist explicitly laments the multi-year delay ('What is even worse... a full four years have passed') before the reputation-restoration notice was finally posted."
+    },
+    "U026": {
+      "frame": "Factual_and_Procedural",
+      "rationale": "The text objectively narrates the timeline of the student surrendering to the police, being detained, and the prosecution filing charges, without any journalistic evaluation."
+    },
+    "U027": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The news report explicitly criticises the rigid and flawed prosecutorial logic of demanding a student seek teacher assistance while actively being beaten by 15 people in a restroom."
+    },
+    "U028": {
+      "frame": "Factual_and_Procedural",
+      "rationale": "The text provides an objective narration of the compensation decision, the amount awarded, and the official mandate to restore the student's reputation."
+    },
+    "U029": {
+      "frame": "Factual_and_Procedural",
+      "rationale": "The text objectively states the factual background of the case, including the date, the student's age, and his school."
+    },
+    "U030": {
+      "frame": "Factual_and_Procedural",
+      "rationale": "The text objectively reports the court's first-instance ruling of justifiable self-defense and acquittal, along with the factual length of the 336-day custody."
+    },
+    "U031": {
+      "frame": "Delayed_Justice_and_Harm",
+      "rationale": "The comment reflects on the concept of 'delayed justice', questioning whether belated justice still holds any meaning after irreversible harm has been done."
+    },
+    "U032": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The comment expresses suspicions of power and money influence, suggesting that social background determines guilt and the length of detention."
+    },
+    "U033": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The comment calls for prosecutorial and judicial accountability, arguing that making officials pay compensation out of pocket would reduce absurd rulings and wrongful cases."
+    },
+    "U034": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The comment questions whether personal financial liability would enhance the sense of responsibility among judges, aligning with calls for institutional accountability."
+    },
+    "U035": {
+      "frame": "Delayed_Justice_and_Harm",
+      "rationale": "The comment directly reflects on the 336-day wrongful custody, questioning if the victim is simply supposed to consider this lost time as 'bad luck'."
+    },
+    "U036": {
+      "frame": "Victim_Skepticism_and_Blaming",
+      "rationale": "The comment suggests that the defending student might have bullied others first, implying the 15 attackers should have sought help instead of gathering to beat him, which constitutes victim-blaming."
+    },
+    "U037": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The comment criticises the official notice for lacking an apology and maintaining a stubborn tone, pointing to institutional arrogance and lack of accountability."
+    },
+    "U038": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The comment explicitly voices suspicions of power and relational influence ('guanxi') within the procuratorate."
+    },
+    "U039": {
+      "frame": "Off_Topic_or_Noise",
+      "rationale": "The comment mentions a 7-year detention and an 'economic case', which is factually detached from this specific school-bullying self-defense case."
+    },
+    "U040": {
+      "frame": "Bullying_and_Defense_Stance",
+      "rationale": "The comment shows strong supportive solidarity with the student's self-defense, praising it as heroic, and fiercely condemns the bullies."
+    },
+    "U041": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The comment directly criticises the prosecution's shamelessness in filing a counter-appeal and wishes for karmic accountability to fall upon the officials involved."
+    },
+    "U042": {
+      "frame": "Victim_Skepticism_and_Blaming",
+      "rationale": "The comment portrays the beaten student as a 'bad classmate' to justify the group assault by the whole class, demonstrating clear victim skepticism and blaming."
+    },
+    "U043": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The comment sarcastically mocks the prosecutorial logic of demanding the victim seek help during the assault, joking that one should wait until beaten to death to ask for help."
+    },
+    "U044": {
+      "frame": "Bullying_and_Defense_Stance",
+      "rationale": "The comment praises the student for fighting back during the 15-on-1 assault, expressing satisfaction that the attackers paid a price and supporting the act of self-defense."
+    },
+    "U045": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The comment harshly critiques the professional competence of the legal and institutional authorities handling the case."
+    },
+    "U046": {
+      "frame": "Bullying_and_Defense_Stance",
+      "rationale": "The comment expresses extreme condemnation of school bullies and strong support for self-defense, arguing that even lethal force against bullies should be permissible."
+    },
+    "U047": {
+      "frame": "Off_Topic_or_Noise",
+      "rationale": "The comment is unrelated spam mentioning specific individuals in Wenchang and a 15-day detention, lacking any observable connection to the case."
+    },
+    "U048": {
+      "frame": "Factual_and_Procedural",
+      "rationale": "The comment affirms the case's value as a classic precedent for justifiable self-defense that will guide future legal practices and contribute to a sound legal society."
+    },
+    "U049": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The comment questions the flawed policing and prosecutorial logic regarding the age of criminal responsibility, comparing the nearly one-year detention of this junior high student to other cases."
+    },
+    "U050": {
+      "frame": "Off_Topic_or_Noise",
+      "rationale": "The comment uses a metaphor about traffic lights and emergency vehicles, which is completely unrelated and factually detached from the school-bullying case."
+    },
+    "U051": {
+      "frame": "Delayed_Justice_and_Harm",
+      "rationale": "The comment reflects on the multi-year delay and expresses concern for the secondary life harm and current well-being of the child."
+    },
+    "U052": {
+      "frame": "Off_Topic_or_Noise",
+      "rationale": "This is a generic platform praise template ('Your comment is so talented, deserves to be liked') unrelated to the case facts."
+    },
+    "U053": {
+      "frame": "Delayed_Justice_and_Harm",
+      "rationale": "The comment focuses on the multi-year delay (2019 to 2023) and the nearly one-year wrongful custody, questioning why justice took so long."
+    },
+    "U054": {
+      "frame": "Delayed_Justice_and_Harm",
+      "rationale": "The comment sarcastically reflects on the inadequacy of a belated reputation-restoration notice to undo the harm, suggesting it doesn't make up for the delay."
+    },
+    "U055": {
+      "frame": "Bullying_and_Defense_Stance",
+      "rationale": "The comment points out that anyone who can rally 15 attackers is the real bully, condemning the aggressors."
+    },
+    "U056": {
+      "frame": "Delayed_Justice_and_Harm",
+      "rationale": "The comment reflects on the concept of delayed justice, arguing that justice arriving late means it was absent when the victim actually needed it."
+    },
+    "U057": {
+      "frame": "Victim_Skepticism_and_Blaming",
+      "rationale": "The comment focuses on the defender carrying a pre-prepared pocketknife, showing skepticism toward the victim's innocence."
+    },
+    "U058": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The comment sarcastically mocks the prosecutorial logic by suggesting the prosecutor should be surrounded by 15 people and told to seek help from teachers."
+    },
+    "U059": {
+      "frame": "Victim_Skepticism_and_Blaming",
+      "rationale": "The comment questions the 'perfect victim' narrative, expressing skepticism that the beaten party is definitely innocent."
+    },
+    "U060": {
+      "frame": "Victim_Skepticism_and_Blaming",
+      "rationale": "The comment questions the defender's prior character, the fact that he carried a knife, and suggests he might have been the one bullying others first."
+    },
+    "U061": {
+      "frame": "Factual_and_Procedural",
+      "rationale": "The comment objectively notes the case's timeline and affirms its value as a national typical self-defense case (Supreme People's Court precedent)."
+    },
+    "U062": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The comment uses a sarcastic analogy (Japan attacking) to mock the rigid prosecutorial logic of not fighting back and seeking help instead."
+    },
+    "U063": {
+      "frame": "Bullying_and_Defense_Stance",
+      "rationale": "The comment expresses supportive solidarity with the student's courage to fight back in self-defense against the bullies."
+    },
+    "U064": {
+      "frame": "Off_Topic_or_Noise",
+      "rationale": "This is a standard platform deletion placeholder ('Comment taken away by Martian netizens')."
+    },
+    "U065": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The comment critiques the counter-appeal's demand for teacher assistance by sarcastically questioning the usefulness of seeking help."
+    },
+    "U066": {
+      "frame": "Bullying_and_Defense_Stance",
+      "rationale": "The comment asks whether the bullies were criminally detained, calling for punishment of the aggressors."
+    },
+    "U067": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The comment directly critiques the flawed prosecutorial logic of expecting someone to seek help during a 15-on-1 assault and attributes it to an abuse of power."
+    },
+    "U068": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The comment sarcastically mocks the demand to seek teacher help ('shi zhang') by punning it with a military division commander."
+    },
+    "U069": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The comment uses phonetic homophones ('fei fa ji ya' / flying law chicken duck) for unlawful detention and calls for prosecutorial accountability."
+    },
+    "U070": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The comment sarcastically targets the specific procuratorate (Jishou City Procuratorate) for its flawed handling of the case."
+    },
+    "U071": {
+      "frame": "Delayed_Justice_and_Harm",
+      "rationale": "The comment reflects on the nearly one-year wrongful custody ('sat in jail for a year for nothing') and demands compensation for the harm."
+    },
+    "U072": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The comment critiques the flawed logic of the officials, attributing their rigid stance to privilege and a disconnect from reality."
+    },
+    "U073": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The comment demands prosecutorial accountability by proposing the dismissal of the chief prosecutor involved in the case."
+    },
+    "U074": {
+      "frame": "Delayed_Justice_and_Harm",
+      "rationale": "The comment uses ironic praise ('this justice is really fast') to highlight the 336-day wrongful custody and delayed justice."
+    },
+    "U075": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The comment demands personal accountability from the officials, suggesting the judge involved should personally pay the compensation."
+    },
+    "U076": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The comment criticises the flawed policing and prosecutorial decision to detain the student rather than allowing bail pending trial."
+    },
+    "U077": {
+      "frame": "Delayed_Justice_and_Harm",
+      "rationale": "The comment explicitly points out that the compensation is too low ('赔偿太低'), which aligns with the codebook's definition of inadequate compensation."
+    },
+    "U078": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The comment sarcastically mocks the prosecutorial logic of seeking help, suggesting the victim should have 'crawled to the procuratorate for help'."
+    },
+    "U079": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The comment demands an investigation into the Jishou Procuratorate, calling for prosecutorial accountability."
+    },
+    "U080": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The comment criticises the rigid justice system's logic, implying that the authorities just want victims to submit to adversity rather than defend themselves."
+    },
+    "U081": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The comment sarcastically mocks the counter-appeal's demand that the student should have sought help from teachers and classmates during a 15-on-1 assault."
+    },
+    "U082": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The comment questions whether the state or the city procuratorate is paying the compensation, pointing towards prosecutorial accountability."
+    },
+    "U083": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The comment sarcastically asks the appellant to demonstrate how to seek help from the police while facing an immediate threat to personal safety."
+    },
+    "U084": {
+      "frame": "Delayed_Justice_and_Harm",
+      "rationale": "The comment reflects on the secondary harm of the 300+ days in custody, lost schooling, and inadequate compensation."
+    },
+    "U085": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The comment expresses suspicions of power or money influencing the reckless handling of the case by the authorities."
+    },
+    "U086": {
+      "frame": "Delayed_Justice_and_Harm",
+      "rationale": "The comment uses irony to highlight the 6-year delay before the reputation restoration for the 300+ days of wrongful custody."
+    },
+    "U087": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The comment sarcastically mocks the unrealistic expectation of calling the police during a life-or-death moment."
+    },
+    "U088": {
+      "frame": "Delayed_Justice_and_Harm",
+      "rationale": "The comment ironically praises the 'efficiency' of the multi-year delay (released in 2020, impact eliminated in 2026)."
+    },
+    "U089": {
+      "frame": "Bullying_and_Defense_Stance",
+      "rationale": "The comment expresses supportive solidarity with the concept of fighting back against those who try to destroy you."
+    },
+    "U090": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The comment sarcastically mocks the prosecutorial logic of asking a victim to seek help from teachers while being surrounded and beaten by a dozen people."
+    },
+    "U091": {
+      "frame": "Delayed_Justice_and_Harm",
+      "rationale": "The comment reflects on the concept of delayed justice, stating that 'justice delayed is justice denied'."
+    },
+    "U092": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The comment quotes the counter-appeal's rationale and directly criticises it as 'easier said than done' (站着说话不腰疼)."
+    },
+    "U093": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The comment criticises the flawed logic of the prosecution, pointing out that if everyone facing immediate threats must seek police help, self-defense would become invalid."
+    },
+    "U094": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The comment demands to know if the procuratorate received any punishment, calling for prosecutorial accountability."
+    },
+    "U095": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The comment criticises the rigid legal system that makes self-defense practically impossible to achieve ('visible but unreachable')."
+    },
+    "U096": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The comment criticises the flawed policing logic, stating that detaining someone first and acquitting them later is a disguised punishment."
+    },
+    "U097": {
+      "frame": "Bullying_and_Defense_Stance",
+      "rationale": "The comment highlights the severe imbalance of the bullying incident (1 person beaten by 15 peers), condemning the bullying."
+    },
+    "U098": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The comment sarcastically mocks the chief prosecutor's logic that the victim should have called the police or teachers before being beaten."
+    },
+    "U099": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The comment uses the phonetic homophone '鸡鸭' (chickens and ducks) for '羁押' (detention) to criticise the unlawful detention of a self-defender."
+    },
+    "U100": {
+      "frame": "Mechanical_Justice_Critique",
+      "rationale": "The comment demands prosecutorial accountability, asking what punishment the chief prosecutor should receive since taxpayers' money was used for compensation."
+    }
+  }
+}
