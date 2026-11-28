@@ -8,11 +8,16 @@
 
 ## Project Brief
 
-- **Research Question:** How do news reports and online public comments frame the same Chinese self-defense case differently—and can an LLM reliably code Chinese legal comments filled with irony, rhetorical questions, and homophone slang?
-- **Method:** Collected `297` news paragraphs and de-identified portal comments via web scraping (`BeautifulSoup`) and a read-only REST API on China's Supreme People's Court Guiding Case No. 225 (school-bullying self-defense, 2019–2026), drew an upvote-stratified sample (`N = 100`: `30` news + `70` comments), coded all `100` units by hand across six frames, and tested `gemini-3.1-pro-preview` (`temperature = 0.0`) before and after adding legal-context rules.
-- **Findings:**
-  1. **Methodological:** Zero-shot prompting fell below reliability standards (`79%` accuracy, `Cohen's κ = 0.719`), whereas legal-context rules raised agreement with manual coding to **`96%` (`κ = 0.944`)**, leaving `4` mixed-theme comments flagged for Principal Investigator (PI) review.
-  2. **Substantive:** News paragraphs focused on factual/procedural narration (**`76.7%`**), while netizen comments centred on critiquing mechanical policing and prosecution (**`58.6%`**, drawing the highest engagement at `49.7` mean / `16` median upvotes).
+### Research Question
+How do news reports and online public comments frame the same Chinese self-defense case differently—and can an LLM reliably code Chinese legal comments filled with irony, rhetorical questions, and homophone slang?
+
+### Method
+Collected `297` news paragraphs and de-identified portal comments via web scraping (`BeautifulSoup`) and a read-only REST API on China's Supreme People's Court Guiding Case No. 225 (school-bullying self-defense, 2019–2026), drew an upvote-stratified sample (`N = 100`: `30` news + `70` comments), coded all `100` units by hand across six frames, and tested `gemini-3.1-pro-preview` (`temperature = 0.0`) before and after adding legal-context rules.
+
+### Findings
+**Methodological:** Zero-shot prompting fell below reliability standards (`79%` accuracy, `Cohen's κ = 0.719`), whereas legal-context rules raised agreement with manual coding to **`96%` (`κ = 0.944`)**, leaving `4` mixed-theme comments flagged for Principal Investigator (PI) review.
+
+**Substantive:** News paragraphs focused on factual/procedural narration (**`76.7%`**), while netizen comments centred on critiquing mechanical policing and prosecution (**`58.6%`**, drawing the highest engagement at `49.7` mean / `16` median upvotes).
 
 ---
 
