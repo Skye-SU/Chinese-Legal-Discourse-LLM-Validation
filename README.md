@@ -1,5 +1,5 @@
 # Chinese Legal Discourse: Collection, Frame Coding & AI Validation
-### 刑事司法舆论的框架编码与 LLM 信度验证：吉首少年正当防卫案（最高法225号指导案例）
+### 刑事司法舆论的框架编码与 LLM 信度验证：湖南吉首少年正当防卫案（最高法225号指导案例）
 
 - **Read Full Executed Notebook in Browser (No Setup Needed):** [Open via Jupyter nbviewer ↗](https://nbviewer.org/github/Skye-SU/Chinese-Legal-Discourse-LLM-Validation/blob/main/Jishou_SelfDefense_Discourse_Pilot.ipynb)
 - **Notebook & Data:** [`Jishou_SelfDefense_Discourse_Pilot.ipynb`](Jishou_SelfDefense_Discourse_Pilot.ipynb) · [`data/`](data/)
@@ -14,7 +14,7 @@ When that belated notice put the case back in the national spotlight, it opened 
 
 ### Research Questions
 
-1. **Media vs. Public Framing:** How do mainstream Chinese news reports and ordinary netizens talk about the same self-defense case differently—and which frames attract the strongest public support?
+1. **Media vs. Public Framing:** How do news reports and online public comments frame the same Chinese self-defense case differently?
 2. **Can an LLM Read Chinese Legal Irony?** Online comments on Chinese legal cases rarely state opinions plainly; netizens rely on sarcasm (`「等被打死了，再去求救吧」`), rhetorical questions (`「检查长应该受什么处分？」`), and homophone slang (`「飞法鸡鸭」` for unlawful detention). Can a large language model classify such text reliably enough for research use?
 
 ---
