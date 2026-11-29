@@ -1,4 +1,4 @@
-# Frame Coding and LLM Reliability Validation of Criminal Justice Public Opinion: The Jishou, Hunan Juvenile Self-Defense Case (SPC Guiding Case No. 225)
+# Criminal Justice Public Opinion in China: Frame Coding and LLM Validation of a Self-Defense Case
 ### 刑事司法舆论的框架编码与 LLM 信度验证：湖南吉首少年正当防卫案（最高法225号指导案例）
 
 - **Read Full Executed Notebook in Browser (No Setup Needed):** [Open via Jupyter nbviewer ↗](https://nbviewer.org/github/Skye-SU/Chinese-Legal-Discourse-LLM-Validation/blob/main/Jishou_SelfDefense_Discourse_Pilot.ipynb)
